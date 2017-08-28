@@ -1,15 +1,11 @@
 ## Before you begin
+
+For better experience, we recommend you to follow the official installation guide here: [https://developer.xamarin.com/guides/android/getting_started/installation/windows/](https://developer.xamarin.com/guides/android/getting_started/installation/windows/)
+
 * Ensure you are connected to internet as most of the packages, SDKs will get downloaded over the internet during installation.
 * Ensure you have sufficient RAM available (if you plan to use emulator which can range from 512 Mb to 2048 Mb in size), we recommend at-least 8 Gb RAM but 4 Gb RAM should work fine.
 * You'll need to sign in using your Microsoft email id (you@outlook.com or you@hotmail.com etc, optionally you may use your organisation account which is configured as Office365 account), sign up for a free Microsoft email here: [https://outlook.live.com/owa/](https://outlook.live.com/owa/)
 * You'll need to sign up for Xamarin account as well to continue using Xamarin services, create your's for free here: [https://www.xamarin.com/account/register](https://www.xamarin.com/account/register)
-
-
-### System requirements
-
-**Windows**
-
-For better experience, we recommend you to follow the official installation guide here: [https://developer.xamarin.com/guides/android/getting_started/installation/windows/](https://developer.xamarin.com/guides/android/getting_started/installation/windows/)
 
 * Windows 10 with latest updates (Download your copy [here](https://www.microsoft.com/en-in/software-download/windows10ISO))
 * Visual Studio 2017 with latest updates (Download your copy of [Community edition here](https://www.visualstudio.com/downloads/))
