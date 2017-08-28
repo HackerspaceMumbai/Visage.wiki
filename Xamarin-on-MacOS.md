@@ -1,4 +1,4 @@
-##Before you begin
+## Before you begin
 
 For better experience, we recommend you to follow the official installation guide here: [https://docs.microsoft.com/en-us/visualstudio/mac/installation](https://docs.microsoft.com/en-us/visualstudio/mac/installation)
 
