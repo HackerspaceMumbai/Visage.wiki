@@ -8,14 +8,14 @@
 
 * Open Visual Studio, Select **Tools** menu, Select **Options** menu, Select **Xamarin** as option on left (**Options** window will open, you may need to wait to let it open), on the right you should see **Java Development Kit location**, **Android SDK location** and **Android NDK location**, you can edit the path by clicking on **change** hyper-link button on right of each option. 
 
-* You can optionally enable detailed error logging by setting **Output Verbosity** under **Xamarin Diagnostics** to **Detailed** from **Normal** 
+* You can optionally enable detailed error logging by setting **Output Verbosity** under **Xamarin Diagnostics** option to **Detailed** from **Normal** 
 
 2. [Install Intel HAXM (Hardware Accelerated Execution Manager) for Windows](https://software.intel.com/en-us/android/articles/intel-hardware-accelerated-execution-manager) `requires restart` (if Intel HAXM is installed, we suggest you to repair)
 
 3. If you are developer, chances are you have installed and enabled Hyper-V as service on your PC or laptop, **for Android Emulator to work Hyper-V needs to be disabled**. `requires administrative privilege` To disable Hyper-V, open **Command Prompt** with administrative rights (Right click and select Run As Administrator), type `bcdedit /set hypervisorlaunchtype off ` and hit enter on keyboard. `requires restart`. You may use `
 bcdedit /set hypervisorlaunchtype auto` to enable Hyper-V again. `requires restart`
 
-4. Chances are emulator was not installed correctly or for a target API or Android SDK or Java JDK path as not set
+4. Chances are emulator was not installed correctly
 
 * Open Visual Studio, Select **Tools** menu, Select **Android**, Select **Android SDK Manager**, wait while the SDK manager starts.
 
@@ -79,4 +79,4 @@ bcdedit /set hypervisorlaunchtype auto` to enable Hyper-V again. `requires resta
 
 * An altogether challenge you may face is, you clone a git repository or copy existing solution and you are able to build the solution but the app won't deploy to emulator or device
 
-  - In this case, make sure your solution is open in Visual Studio, select **Debug** as drop down option (not Debug menu), select **Configuration Manager**, look for the .droid project(s) and ensure checkbox under **Deploy** column, then retry to build and deploy the app, should run in the emulator or device as per your selection.
+  - In this case, make sure your solution is open in Visual Studio, select **Debug** as drop down option (not Debug menu), select **Configuration Manager**, Configuration Manager will show a tabular structure, look for your .Droid project and check if the **checkbox** under **Deploy** column is selected, if not select it, then retry to build and deploy the app.
