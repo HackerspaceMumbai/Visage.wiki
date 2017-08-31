@@ -7,4 +7,5 @@ The project is aimed to organize checkin by an attendee for our meetups using fa
 * [Xamarin on MacOS](https://github.com/MumbaiHackerspace/Visage/wiki/Setup-Xamarin-on-MacOS)
 
 ## Pro Tips
-* [Pro Tips - Windows](https://github.com/MumbaiHackerspace/Visage/wiki/Pro-Tips---Windows)
+* [Pro Tips - Android](https://github.com/MumbaiHackerspace/Visage/wiki/Pro-Tips---Android)
+* [Pro Tips - iOS](https://github.com/MumbaiHackerspace/Visage/wiki/Pro-Tips---iOS)
