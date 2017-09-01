@@ -1,11 +1,15 @@
 ## Visual Studio on Windows PC or Laptop
 
 #### Overview
+
 - Version of Xamarin.iOS should match on both Windows and MacOS PC or Laptop, this will cause your build to fail even if your code is all good.
 
 - Make sure you enable remote logging for the MacOS user (`System Preferences` > `Sharing` > Tick mark `Remote Login` and allow access to specific user(s). (This step on: MacOS PC or Laptop)
 
 - Delete **passphrase.key** file from `C:\Users\{your-account-name}\AppData\Local\Xamarin\MonoTouch` to be able to connect to same MacOS PC or Laptop with either same or different credentials. (This step on: Windows PC or Laptop)
+
+- Depending on version of Visual Studio, when you open/create a cross-platform solution (.Droid, iOS and PCL/Shared projects), next **when you try to build your .iOS project, it would not build at all**, even though you are connected to a remote Mac Agent and everything else seems to be just fine. In this case, look up in the menu bar next to **Debug** drop down and check if the drop down value next to **Debug** drop down is **iPhone Simulator** and not **iPhone** (**iPhone** as an option works for if you want to run the .iOS project on an actual iOS device, but most of the time, you need to select **iPhone Simulator** to be able to build your .iOS project) 
+  > **Note: This was fixed in recent updates of Visual Studio, but chances are you may encounter this bug.**
 
 ### Not able to build iOS app using Visual Studio on Windows PC or Laptop
 
