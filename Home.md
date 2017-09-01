@@ -5,6 +5,7 @@ The project is aimed to organize checkin by an attendee for our meetups using fa
 ### Installation
 * [Xamarin on Windows](https://github.com/MumbaiHackerspace/Visage/wiki/Setup-Xamarin-on-Windows)
 * [Xamarin on MacOS](https://github.com/MumbaiHackerspace/Visage/wiki/Setup-Xamarin-on-MacOS)
+* [Xamarin behind Firewall](https://github.com/MumbaiHackerspace/Visage/wiki/Setup-Xamarin-behind-Firewall)
 
 ## Pro Tips
 * [Pro Tips - Android](https://github.com/MumbaiHackerspace/Visage/wiki/Pro-Tips---Android)
