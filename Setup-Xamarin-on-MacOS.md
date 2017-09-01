@@ -1,6 +1,6 @@
 ## Do not own a MacOS PC or Laptop!
 
-Most of you might not have a MacOS PC or Laptop and the initial investment may not sound right to you, in that case we suggest you to explore [http://www.macincloud.com/](http://www.macincloud.com/), a Mac as a hosted service provider (Virtual Machine) without you having to bear upfront cost to own a MacOS PC or Laptop.
+Most of you might not have a MacOS PC or Laptop and the initial investment may not sound right to you, in that case we suggest you to explore [http://www.macincloud.com/](http://www.macincloud.com/), a Mac as a hosted service provider (Physical Machine instance over RDP) without you having to bear upfront cost to own a MacOS PC or Laptop.
 
 > **Disclaimer:** This is not a paid endorsment, we shared from our personal experience where may of us want to be able to ship iOS apps but may not want to simply purchase a MacOS PC or Laptop, instead we can opt for a VM and save our initial investment. (**Note: Running MacOS on a Virutal Machine using Oracle VirtualBox, VMWare is illegal however since you are opting to a hosted service using Virtual Machines hosted by MacInCloud is completely legal**)
 
