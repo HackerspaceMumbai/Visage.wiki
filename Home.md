@@ -9,3 +9,4 @@ The project is aimed to organize checkin by an attendee for our meetups using fa
 ## Pro Tips
 * [Pro Tips - Android](https://github.com/MumbaiHackerspace/Visage/wiki/Pro-Tips---Android)
 * [Pro Tips - iOS](https://github.com/MumbaiHackerspace/Visage/wiki/Pro-Tips---iOS)
+* [Pro Tips - XAML](https://github.com/MumbaiHackerspace/Visage/wiki/Pro-Tips---XAML)
