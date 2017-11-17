@@ -1,6 +1,6 @@
 ## Before you begin
 
-For better experience, we recommend you to follow the official installation guide here: [https://developer.xamarin.com/guides/android/getting_started/installation/windows/](https://developer.xamarin.com/guides/android/getting_started/installation/windows/)
+For better experience, we recommend you to follow the official installation guide here: [https://developer.xamarin.com/guides/cross-platform/getting_started/installation/windows/](https://developer.xamarin.com/guides/cross-platform/getting_started/installation/windows/)
 
 * Ensure you are connected to internet as most of the packages, SDKs will get downloaded over the internet during installation.
 * Ensure you have sufficient RAM available (if you plan to use emulator which can range from 512 Mb to 2048 Mb in size), we recommend at-least 8 Gb RAM but 4 Gb RAM should work fine.
