@@ -5,8 +5,11 @@
 1. But it lacked in one crucial aspect: Their API did not expose a "POST" checkin endpoint and the app had no feature for a checkout. Latter is required from a civic building code regulations for many venues.
 **This hampered our efforts to have an accurate view for attendee checkins and checkouts and register the attendance for individual sessions**
 
-1. For the forseeable future, due to **COVID19** restrictions, we expect venues will have 
-reduced capacities
-b. emphasise on contactless operations. 
-c. implement stringent visitor identification to comply with #COVID19 statutes.
-As such no-shows need to be curtailed drastically, especially when most of our events are houseful. With Visage, we intend to automate this denylist: Think of it as a credit rating of your RSVP etiquette😁
+1. For the forseeable future, we expect venues will
+    1. Operate at reduced capacities
+    1. Emphasise on contactless operations.
+    1. Implement stringent visitor identification to comply with **#COVID19** statutes.
+
+As such "Know Your Attendee" for contact & trace will be enforced and no-shows will be curtailed drastically.
+
+>Think of Visage as a credit rating of your RSVP etiquette😁
